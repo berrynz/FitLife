@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FitLife - Seu app de fitness moderno</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link rel="stylesheet" href="main.css" />
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+    <a class="navbar-brand" href="#">FitLife</a>
+    <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarMenu"
+        aria-controls="navbarMenu"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+    >
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#features">Recursos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Depoimentos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#download">Baixe</a></li>
+        </ul>
+    </div>
+    </div>
+</nav>
+
+<section class="hero">
+    <div>
+    <h1>Transforme seu corpo e mente</h1>
+    <p>O app FitLife ajuda você a alcançar seus objetivos com treinos personalizados e acompanhamento inteligente.</p>
+    <a href="#download" class="btn btn-primary">Baixe agora</a>
+    </div>
+</section>
+
+<section id="features" class="container">
+    <h2 class="section-title">Por que escolher o FitLife?</h2>
+    <div class="row g-4">
+    <div class="col-md-4">
+        <div class="feature-card text-center h-100">
+        <i class="fas fa-dumbbell"></i>
+        <h5 class="mb-3 mt-3">Treinos Personalizados</h5>
+        <p>Planos feitos para você, adaptados ao seu nível e objetivos.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="feature-card text-center h-100">
+        <i class="fas fa-heartbeat"></i>
+        <h5 class="mb-3 mt-3">Monitoramento de Saúde</h5>
+        <p>Acompanhe seu progresso, batimentos e saúde geral em tempo real.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="feature-card text-center h-100">
+        <i class="fas fa-users"></i>
+        <h5 class="mb-3 mt-3">Comunidade Ativa</h5>
+        <p>Participe de desafios, compartilhe conquistas e motive-se junto.</p>
+        </div>
+    </div>
+    </div>
+</section>
+
+<section id="testimonials" class="bg-light">
+    <div class="container">
+    <h2 class="section-title">O que nossos usuários dizem</h2>
+    <div class="d-flex flex-wrap justify-content-center">
+        <div class="testimonial">
+        <p>"O FitLife mudou minha rotina! Os treinos são incríveis e o acompanhamento é super motivador."</p>
+        <div class="author">— Ana Silva</div>
+        </div>
+        <div class="testimonial">
+        <p>"Adoro a comunidade e os desafios semanais. Nunca me senti tão motivado a praticar exercícios."</p>
+        <div class="author">— João Pereira</div>
+        </div>
+        <div class="testimonial">
+        <p>"Aplicativo intuitivo, fácil de usar e com ótimas recomendações personalizadas."</p>
+        <div class="author">— Camila Souza</div>
+        </div>
+    </div>
+    </div>
+</section>
+
+<!-- Download CTA -->
+<section id="download" class="container text-center">
+    <h2 class="section-title">Pronto para começar?</h2>
+    <p class="mb-4">Baixe o FitLife e transforme sua vida hoje mesmo!</p>
+    <a href="#" class="btn btn-primary btn-lg">Baixar para iOS</a>
+    <a href="#" class="btn btn-outline-primary btn-lg ms-3">Baixar para Android</a>
+</section>
+
+<footer>
+    <p>© 2025 FitLife. Todos os direitos reservados.</p>
+    <div>
+    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Navbar muda de cor ao rolar
+    window.addEventListener('scroll', function() {
+    const navbar = document.querySelector('.navbar');
+    if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+    } else {
+        navbar.classList.remove('scrolled');
+    }
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+body {
+  background-color: #f8f7f5;
+  color: #3a3a3a;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.navbar {
+  transition: background-color 0.3s ease;
+  padding: 1rem 2rem;
+}
+
+.navbar.scrolled {
+  background-color: #e6dfd8;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #5a4d41;
+}
+
+.nav-link {
+  color: #5a4d41;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #8c7b6b;
+}
+
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1554284126-4d56b1f2a5d1?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-shadow: 0 0 8px rgba(0,0,0,0.7);
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  max-width: 600px;
+}
+
+.btn-primary {
+  background-color: #8c7b6b;
+  border: none;
+  font-weight: 600;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #5a4d41;
+}
+
+section {
+  padding: 5rem 0;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 2.5rem;
+  color: #5a4d41;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.feature-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgb(0 0 0 / 0.1);
+  padding: 2rem;
+  transition: transform 0.3s ease;
+  height: 100%;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.15);
+}
+
+.feature-card i {
+  font-size: 3rem;
+  color: #8c7b6b;
+  margin-bottom: 1rem;
+}
+
+.testimonial {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 12px rgb(0 0 0 / 0.1);
+  margin: 1rem;
+  max-width: 600px;
+}
+
+.testimonial p {
+  font-style: italic;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.testimonial .author {
+  font-weight: 700;
+  color: #5a4d41;
+}
+
+footer {
+  background-color: #5a4d41;
+  color: #f8f7f5;
+  padding: 2rem 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #f8f7f5;
+  margin: 0 0.5rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #d1c7bb;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .testimonial {
+    max-width: 100%;
+    margin: 1rem 0;
+  }
+}
